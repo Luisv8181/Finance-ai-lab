@@ -1,6 +1,6 @@
 # Automated Opportunity Review Queue
 
-Generated: **2026-11-16T22:52:43+00:00**
+Generated: **2026-11-24T00:49:09+00:00**
 
 This is a machine-generated discovery queue, not a verified opportunity list.
 A human should confirm dates, eligibility, cost, location, and application status on the official page.
@@ -31,10 +31,10 @@ Source: https://www.finos.org/engage-with-our-community
 - [Community](https://www.finos.org/engage-with-our-community)
 - [Community Blog](https://www.finos.org/blog)
 - [Community Code of Conduct](https://www.finos.org/code-of-conduct?hsLang=en-us)
-- [Community Code of Conduct |](https://www.finos.org/code-of-conduct?hsLang=ja-jp)
+- [Community Code of Conduct |](https://www.finos.org/code-of-conduct?hsLang=en)
 - [Community Events](https://www.finos.org/featured-events)
 - [Community Quickstart](https://www.finos.org/get-involved)
-- [Community Quickstart.](https://www.finos.org/get-involved?hsLang=ja-jp)
+- [Community Quickstart.](https://www.finos.org/get-involved?hsLang=en)
 - [Community Spotlight](https://www.finos.org/community-spotlight)
 - [Contribute](https://community.finos.org/docs/governance/Software-Projects/contribution)
 - [FINOS Community Site](https://community.finos.org/)
@@ -86,15 +86,10 @@ Source: https://www.nvidia.com/gtc/events/
 
 - [Get More Details](https://www.nvidia.com/en-tw/gtc/taipei/)
 - [GTC Taipei](https://www.nvidia.com/en-tw/gtc/)
-- [Register Now](https://www.nvidia.com/gtc/dc/pricing/)
 - [Watch GTC Taipei Sessions](https://www.nvidia.com/en-us/on-demand/playlist/playList-1e4f6d1d-64d3-4263-bcaa-e06b47b1f0fa/?gtcnavinherit=true)
 
 ## Break Through Tech AI
 
 Source: https://www.breakthroughtech.org/programs/the-ai-program/
 
-- [AI Program](https://www.breakthroughtech.org/programs/the-ai-program/#ai-program)
-- [Agentic AI](https://www.breakthroughtech.org/programs/the-ai-program/#agentic-ai)
-- [Programs](https://www.breakthroughtech.org/programs/)
-- [Submit an Interest Form](https://breakthroughtech.tfaforms.net/f/breakthroughtech-program-interest-v5)
-- [Submit Interest Form](https://www.breakthroughtech.org/programs/the-ai-program/#interest-form)
+_Scanner error: URLError: <urlopen error timed out>_
