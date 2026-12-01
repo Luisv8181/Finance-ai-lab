@@ -1,6 +1,6 @@
 # Automated Opportunity Review Queue
 
-Generated: **2026-11-24T00:49:09+00:00**
+Generated: **2026-12-01T03:50:26+00:00**
 
 This is a machine-generated discovery queue, not a verified opportunity list.
 A human should confirm dates, eligibility, cost, location, and application status on the official page.
