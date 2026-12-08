@@ -1,6 +1,6 @@
 # Automated Opportunity Review Queue
 
-Generated: **2026-12-01T03:50:26+00:00**
+Generated: **2026-12-08T02:58:01+00:00**
 
 This is a machine-generated discovery queue, not a verified opportunity list.
 A human should confirm dates, eligibility, cost, location, and application status on the official page.
@@ -15,10 +15,8 @@ Source: https://www.finos.org/hosted-events
 - [Artificial Intelligence (AI)](https://ai.finos.org/)
 - [Email Preferences](https://www.finos.org/hs/manage-preferences/unsubscribe-simple?hsLang=en-us)
 - [FINOS JAPAN EXECUTIVE SEMINAR 2026](https://www.finos.org/hosted-events/2026-12-10-finos-japan-executive-seminar?hsLang=en-us)
-- [Open Source Maturity Model](https://osr.finos.org/docs/bok/OSMM/Introduction)
 - [Open Source Readiness Initiative](https://www.finos.org/open-source-readiness)
 - [Open Source Summit Japan](https://events.linuxfoundation.org/open-source-summit-japan/)
-- [Our Developer Toolchain](https://odp.finos.org/)
 - [Register for the Webinar Here](https://zoom.us/webinar/register/9617891588996/WN_mWNVM3-vSBuGJK5bpKmtcw)
 - [Training](https://training.linuxfoundation.org/finos/)
 
@@ -27,7 +25,7 @@ Source: https://www.finos.org/hosted-events
 Source: https://www.finos.org/engage-with-our-community
 
 - [FINOS Community Calendar](https://www.finos.org/calendar)
-- [All Projects Landscape](https://landscape.finos.org/)
+- [All of our Projects](https://landscape.finos.org/)
 - [Community](https://www.finos.org/engage-with-our-community)
 - [Community Blog](https://www.finos.org/blog)
 - [Community Code of Conduct](https://www.finos.org/code-of-conduct?hsLang=en-us)
@@ -36,8 +34,7 @@ Source: https://www.finos.org/engage-with-our-community
 - [Community Quickstart](https://www.finos.org/get-involved)
 - [Community Quickstart.](https://www.finos.org/get-involved?hsLang=en)
 - [Community Spotlight](https://www.finos.org/community-spotlight)
-- [Contribute](https://community.finos.org/docs/governance/Software-Projects/contribution)
-- [FINOS Community Site](https://community.finos.org/)
+- [FINOS Community Docs](https://community.finos.org/)
 - [Join our Slack channel](https://finos-lf.slack.com/messages/finos-community/)
 - [Projects](https://www.finos.org/projects)
 - [Projects](http://landscape.finos.org)
@@ -92,4 +89,8 @@ Source: https://www.nvidia.com/gtc/events/
 
 Source: https://www.breakthroughtech.org/programs/the-ai-program/
 
-_Scanner error: URLError: <urlopen error timed out>_
+- [AI Program](https://www.breakthroughtech.org/programs/the-ai-program/#ai-program)
+- [Agentic AI](https://www.breakthroughtech.org/programs/the-ai-program/#agentic-ai)
+- [Programs](https://www.breakthroughtech.org/programs/)
+- [Submit an Interest Form](https://breakthroughtech.tfaforms.net/f/breakthroughtech-program-interest-v5)
+- [Submit Interest Form](https://www.breakthroughtech.org/programs/the-ai-program/#interest-form)
