@@ -1,6 +1,6 @@
 # Automated Opportunity Review Queue
 
-Generated: **2026-12-08T02:58:01+00:00**
+Generated: **2026-12-15T10:47:25+00:00**
 
 This is a machine-generated discovery queue, not a verified opportunity list.
 A human should confirm dates, eligibility, cost, location, and application status on the official page.
@@ -14,9 +14,7 @@ Source: https://www.finos.org/hosted-events
 - [Podcast: Open Source in Finance](https://www.finos.org/open-source-in-finance-podcast)
 - [Artificial Intelligence (AI)](https://ai.finos.org/)
 - [Email Preferences](https://www.finos.org/hs/manage-preferences/unsubscribe-simple?hsLang=en-us)
-- [FINOS JAPAN EXECUTIVE SEMINAR 2026](https://www.finos.org/hosted-events/2026-12-10-finos-japan-executive-seminar?hsLang=en-us)
 - [Open Source Readiness Initiative](https://www.finos.org/open-source-readiness)
-- [Open Source Summit Japan](https://events.linuxfoundation.org/open-source-summit-japan/)
 - [Register for the Webinar Here](https://zoom.us/webinar/register/9617891588996/WN_mWNVM3-vSBuGJK5bpKmtcw)
 - [Training](https://training.linuxfoundation.org/finos/)
 
