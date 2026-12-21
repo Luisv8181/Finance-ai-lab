@@ -1,6 +1,6 @@
 # Automated Opportunity Review Queue
 
-Generated: **2026-12-15T10:47:25+00:00**
+Generated: **2026-12-21T21:39:32+00:00**
 
 This is a machine-generated discovery queue, not a verified opportunity list.
 A human should confirm dates, eligibility, cost, location, and application status on the official page.
@@ -79,9 +79,10 @@ Source: https://us.money2020.com/
 
 Source: https://www.nvidia.com/gtc/events/
 
-- [Get More Details](https://www.nvidia.com/en-tw/gtc/taipei/)
 - [GTC Taipei](https://www.nvidia.com/en-tw/gtc/)
-- [Watch GTC Taipei Sessions](https://www.nvidia.com/en-us/on-demand/playlist/playList-1e4f6d1d-64d3-4263-bcaa-e06b47b1f0fa/?gtcnavinherit=true)
+- [Register Early to Save](https://register.nvidia.com/flow/nvidia/gtc27/reg?regcode=pa-srch-goog-387389&ncid=pa-srch-goog-387389)
+- [Register Now](https://register.nvidia.com/flow/nvidia/gtcssp27/reg/)
+- [Watch GTC Taipei Sessions](https://www.nvidia.com/en-us/on-demand/playlist/playList-1e4f6d1d-64d3-4263-bcaa-e06b47b1f0fa/)
 
 ## Break Through Tech AI
 
